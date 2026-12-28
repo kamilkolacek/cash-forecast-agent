@@ -55,7 +55,7 @@ The dashboard opens at http://localhost:8501. Then open the project in
 | `make weekly` | Deterministic weekly cycle: forecast, variance, scenarios, facts sheet, workbook |
 | `make backtest` | Walk-forward accuracy report (~20s) |
 | `make dashboard` | Launch the dashboard |
-| `make test` | 55 tests |
+| `make test` | 58 tests |
 | `make eval` | Agent evals (needs `ANTHROPIC_API_KEY`) |
 
 ## The company: Northwind Cloud, Inc. (fictional)
