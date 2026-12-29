@@ -9,6 +9,16 @@ which every figure is mechanically checked against the forecast output. All data
 [facts sheet](docs/examples/sample_run/facts.md) it was written from, and the
 [Excel workbook](docs/examples/sample_run/cash_forecast_2026-11-29.xlsx).
 
+## Watch it run
+
+[Cash Forecast Agent Step-by-Step Video](media/Cash%20Forecast%20Agent%20Step-by-Step%20Video.mp4)
+(about 2 minutes, narrated, with subtitles): the agent works through the bank portal, the
+receivables ledger, payables and payroll, the forecast engine, the variance, six scenarios and
+the CFO memo, sped up, and stops for the Treasurer's review. Every figure on screen comes from
+the synthetic sample run in [docs/examples/sample_run](docs/examples/sample_run/); the source
+screens are generic mock-ups. Narration is the open-source Kokoro voice (Apache 2.0), and the
+music is an original synthesized score.
+
 ## Why it's built this way
 
 Cash forecasts fail in two ways that matter to a CFO: the numbers are wrong, or the story
