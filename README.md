@@ -131,6 +131,10 @@ with deterministic checks:
 The graders themselves are unit-tested in normal CI. The live evals run nightly or on demand
 (GitHub Actions → "Agent evals"), so pull requests never spend API credits.
 
+## Client docs
+
+[`client docs/`](client%20docs/) holds consulting materials built from a fresh run of the agent on its sample data, each as a PDF: an executive memo to the CFO, a controls and risk memo, a board presentation, a two-page cash forecast dashboard, a client pitch deck with a 4-week pilot, and an overview and instructions guide. The decks are also editable PowerPoint.
+
 ## Docs
 
 - [Architecture](docs/architecture.md): components, data flow, design decisions
